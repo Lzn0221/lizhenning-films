@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>李振宁 · AIGC 导演与创意开发者 | FILM × CODE</title>
+<meta name="description" content="李振宁，AIGC 导演、创意开发者，ANS 社区 AIGC 负责人。浏览获奖经历、十二部影视作品与创作手记，体验用代码实时生成的影像。">
+<meta property="og:title" content="李振宁 · AIGC 导演与创意开发者 | FILM × CODE">
+<meta property="og:description" content="从中国航展获奖短片《出框》到实时影像实验，探索李振宁的十二部作品。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lzn0221.github.io/lizhenning-films/">
+<link rel="canonical" href="https://lzn0221.github.io/lizhenning-films/">
+<meta property="og:image" content="https://lzn0221.github.io/lizhenning-films/share.jpg">
+<meta name="theme-color" content="#090a0b"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="mark.svg?v=6" type="image/svg+xml">
+<link rel="preload" as="image" href="cover/frame.webp">
+<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="homepage.css?v=6">
+<link rel="stylesheet" href="motion.css?v=7">
+<script>
+try {
+ if((!location.hash||location.hash==='#home'||location.hash==='#opening')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData&&(!sessionStorage.getItem('lz.opening.7')||location.hash==='#opening')){
+  document.documentElement.classList.add('premiere');
+  window.openingGuard=setTimeout(()=>document.documentElement.classList.remove('premiere'),5100)
+ }
+} catch{}
+</script>
+<script src="works.js?v=4" defer></script><script src="lab.js?v=3" defer></script><script src="homepage.js?v=7" defer></script><script src="main.js?v=6" defer></script><script src="camera.js?v=7" defer></script><script src="motion.js?v=7" defer></script>
+</head>
+<body data-mode="home">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 4 20 12 6 20Z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="5" cy="12" r="3"/><path d="M7.6 10.6 15.4 6.4M7.6 13.4 15.4 17.6"/></symbol>
+<symbol id="paper" viewBox="0 0 24 24"><path d="M5 2.5h9l5 5v14H5ZM14 3v5h5M8 12h8M8 16h6"/></symbol>
+<symbol id="cards" viewBox="0 0 24 24"><rect x="7" y="4" width="10" height="16" rx="1"/><path d="m4 5-2 1v12l2 1m16 0 2-1V6l-2-1"/></symbol>
+<symbol id="matrix" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="M7 6 1.5 12 7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></symbol>
+<symbol id="hand" viewBox="0 0 24 24"><path d="M9 21 3 13q0-3 3-1l2 2V5a1.6 1.6 0 0 1 3.2 0v6-4a1.5 1.5 0 0 1 3 0v4-2a1.5 1.5 0 0 1 3 0v3-1.5a1.5 1.5 0 0 1 3 0V16l-2 5Z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-4-2-6-2-10-2v15q5-1 10 1 5-2 10-1V4c-4 0-6 0-10 2v14Z"/></symbol>
+<symbol id="mix" viewBox="0 0 24 24"><path d="M4 7h6m4 0h6M4 17h2m4 0h10"/><circle cx="12" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="ne" viewBox="0 0 24 24"><path d="m5 19 14-14M6 5h13v13"/></symbol>
+<symbol id="west" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="east" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="branch" viewBox="0 0 26 46"><g fill="currentColor" stroke="none">
+<path d="M25 45C9 39 2 23 12 8 5 22 9 36 25 45M10 13Q9 4 18 1Q17 9 10 13M8 20Q1 16 5 7Q9 12 8 20M8 22Q9 14 16 12Q15 19 8 22M8 29Q0 25 1 18Q8 21 8 29M10 30Q8 23 15 18Q16 25 10 30M13 37Q4 36 3 29Q10 30 13 37M15 37Q10 31 16 26Q19 32 15 37M21 43Q13 46 8 39Q16 37 21 43M22 42Q16 39 18 32Q24 36 22 42"/></g></symbol>
+</defs></svg>
+<div class="sky" aria-hidden="true"><div class="halo"></div><canvas id="dust"></canvas></div>
+<div id="prologue" role="dialog" aria-modal="true" aria-label="李振宁作品集开场动画">
+ <div class="passage" aria-hidden="true"></div>
+ <canvas id="lightpath" aria-hidden="true"></canvas>
+ <div class="proTitle" aria-hidden="true"><img src="mark.svg?v=6" width="70" height="55" alt=""><b>李振宁</b><span>FILM <i>×</i> CODE</span></div>
+ <div id="lastFrame" aria-hidden="true"><img alt="" src="cover/frame.webp"></div>
+ <div class="proMeta"><span aria-hidden="true">LZ &nbsp;/&nbsp; <b>00:00:00</b></span><button id="skipStart">跳过开场 <svg viewBox="0 0 22 22"><path d="m5 5 8 6-8 6ZM17 5v12"/></svg></button></div>
+ <div id="proTime"></div>
+</div>
+<div id="travel" aria-hidden="true"></div>
+<header>
+<button id="brand" aria-label="回到首页"><img width="45" height="39" alt="" src="mark.svg?v=6"><span>李振宁<small>FILM × CODE</small></span></button>
+<nav aria-label="切换展览模式">
+<button data-view="home" aria-pressed="true">首页</button>
+<button data-view="arc" aria-pressed="false"><svg><use href="#cards"/></svg>影廊</button>
+<button data-view="grid" aria-pressed="false"><svg><use href="#matrix"/></svg>总览</button>
+<button data-view="lab" aria-pressed="false"><svg><use href="#code"/></svg>代码实验室</button>
+</nav>
+<div class="actions"><button id="again" aria-label="重播开场" title="重播开场"><svg viewBox="0 0 24 24"><path d="M3.5 4v6h6M4 10a8.5 8.5 0 1 1 1.3 7"/><path d="m11 10 4 2.5-4 2.5z" fill="currentColor"/></svg><span>重播开场</span></button><button id="bioLink">关于我</button><button class="shareSite round" aria-label="分享作品集" title="分享作品集"><svg><use href="#share"/></svg></button></div>
+</header>
+<main>
+<section id="home" aria-labelledby="director">
+ <div class="feature">
+  <div class="statement">
+   <div class="folioStamp"><i></i> DIRECTOR &amp; CREATIVE CODER</div>
+   <div class="signature"><h1 id="director">李振宁</h1><img alt="Li Zhenning" src="lettering.svg"></div>
+   <h2>AIGC 导演 <i>×</i> 创意开发者</h2>
+   <div class="brief">
+    <p>ANS 社区 AIGC 负责人、「郑在生成」发起人。主导中国航展获奖短片《出框》，参与央企合作项目《福建宣传片》。</p>
+    <p>我开发了《镜头翻译机》，将机位和运镜转成双语提示词，也用 JavaScript 和 WebGL 创作交互影像。</p>
+   </div>
+   <div class="portals">
+    <button id="enterArc" class="bright"><svg><use href="#cards"/></svg>进入影廊<small>12</small></button>
+    <button id="enterLab"><svg><use href="#code"/></svg>代码实验室</button>
+   </div>
+  </div>
+  <div class="demonstration">
+   <div id="split" style="--split:92%">
+    <div class="plane">
+    <img id="still" alt="《出框》画面" src="cover/frame.webp" fetchpriority="high" draggable="false">
+    <video id="splitVideo" hidden muted playsinline preload="none" aria-hidden="true"></video>
+    <canvas id="ascii" aria-hidden="true"></canvas>
+    </div>
+    <div class="falloff"></div>
+    <canvas id="embers" aria-hidden="true"></canvas>
+    <div class="beam"><b><svg viewBox="0 0 28 18"><path d="M10 4 5 9l5 5m8-10 5 5-5 5"/></svg></b></div>
+    <input id="wipe" type="range" min="0" max="100" value="92" aria-label="拖动分界线对比字符画与原片" aria-describedby="wipeHelp">
+    <div class="clipProgress"></div>
+   </div>
+   <div class="previewBar">
+    <div class="nowPlaying">
+     <button id="screenPlay" aria-label="静音播放六秒实时对比"><svg><use href="#play"/></svg></button>
+     <div><button id="screenNote"><span>出框</span><svg><use href="#ne"/></svg></button>
+     <span id="screenCount">01 / 12</span> <small>00:06</small></div>
+    </div>
+    <span id="wipeHelp">拖动分界线，对比原片和实时字符画</span>
+    <div class="contactSheet">
+     <button id="screenPrev" aria-label="上一幅画面"><svg><use href="#west"/></svg></button>
+     <div id="tape" role="group" aria-label="选取作品画面"></div>
+     <button id="screenNext" aria-label="下一幅画面"><svg><use href="#east"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </div>
+ <section class="honors" aria-labelledby="honorsTitle">
+  <div class="honorsTitle"><h2 id="honorsTitle">获奖经历</h2><span>SELECTED HONORS</span><i></i><button id="fullBio">完整履历<svg><use href="#ne"/></svg></button></div>
+  <ul>
+   <li><strong>优秀作品</strong><span>星火杯 · 2026 中国航展<br>AIGC 影视创意大赛《出框》</span></li>
+   <li><strong>一等奖</strong><span>华北水利水电大学<br>“中金杯”</span></li>
+   <li><strong>二等奖</strong><span>中原黑客松</span></li>
+   <li><strong>三等奖</strong><span>圆方智谷 · AI 入企黑客松<br>永联实业专场</span></li>
+  </ul>
+  <a id="cameraLink" href="#camera">镜头实验台 <svg><use href="#east"/></svg></a>
+ </section>
+ <div class="reelSpan" aria-label="精选作品胶片，点击播放" role="group"><div id="rushes"></div></div>
+ <section id="camera" aria-labelledby="cameraTitle">
+  <div class="controlCopy">
+   <div class="folioStamp"><i></i> CREATIVE CODING</div>
+   <h2 id="cameraTitle">镜头实验台</h2>
+   <p>这个交互演示延续了《镜头翻译机》的设计思路。拖动山景调整视角，换一支镜头，或让摄影机沿湖面推进。选好构图，就能把镜头参数带进中英文提示词。</p>
+   <div class="lens"><label for="focal">焦距</label><input id="focal" type="range" min="24" max="100" step="1" value="42"><output id="glass" for="focal">42 mm</output></div>
+   <div class="shotActions"><button id="drift" aria-pressed="false"><svg><use href="#play"/></svg><span>自动运镜</span></button><button id="resetLens">复位</button></div>
+  </div>
+  <div class="monitor">
+   <div class="scenery">
+    <canvas id="rangeScene" role="img" tabindex="0" aria-label="金色群山与湖面。拖动或用方向键调整镜头。"></canvas>
+    <div class="scope"><i></i><i></i><i></i><i></i><span>LIVE</span><b id="angleRead"></b></div>
+   </div>
+   <div class="underScope"><span id="lensText"></span><button id="getShot">复制双语提示词<svg><use href="#paper"/></svg></button></div>
+  </div>
+ </section>
+ <div class="endLine"><span>李振宁 <i> / </i> LI ZHENNING</span><button id="allFilms">查看全部 12 部作品<svg><use href="#ne"/></svg></button></div>
+</section>
+<section id="exhibit" aria-label="交互影廊" hidden>
+<div class="stage" id="stage"><div id="ring"></div>
+<button id="hit" aria-label="播放当前片段" tabindex="-1"><span><svg><use href="#play"/></svg></span></button></div>
+<div class="caption">
+<div class="meta"><span id="counter">01 / 12</span><span class="pin"></span><span id="kind"></span></div>
+<h1 id="workTitle" aria-live="polite">出框</h1>
+<p id="lead"></p>
+<div class="watch"><button id="watch"><svg><use href="#play"/></svg>播放片段 <span>00:06</span></button><button id="noteBtn" class="subtle"><svg><use href="#book"/></svg>作品简介</button></div>
+</div></section>
+<section id="library" aria-label="作品总览" hidden>
+<div class="gridHead"><h1>全部作品</h1><div id="filter" role="group" aria-label="筛选类别"><button aria-pressed="true">全部</button><button>文化</button><button>剧情</button><button>动画</button><button>商业</button></div></div>
+<div id="gallery"></div>
+</section>
+<section id="lab" aria-label="实时影像实验" hidden>
+<div class="labstage">
+<div class="interactive"><div class="visual"><canvas id="render" aria-label="移动或触摸改变画面效果"></canvas>
+<div class="labHelp"><svg><use href="#hand"/></svg>在画面上移动或滑动</div></div>
+<div class="transport"><button id="renderPlay" aria-label="播放实时特效" title="播放实时特效"><svg><use href="#play"/></svg></button><span id="labTag"></span>
+<input type="range" id="seek" min="0" max="5.95" step="0.01" value="0" aria-label="拖动预览实时特效"><label id="timecode" for="seek">0.00 / 6s</label></div>
+<video hidden id="fxClip" muted playsinline webkit-playsinline preload="none"></video></div>
+<div class="deck">
+<div class="label">实时效果</div>
+<div class="fx" role="group" aria-label="选择实时视觉效果">
+<button aria-pressed="true" data-fx="0"><i></i>粒子</button>
+<button aria-pressed="false" data-fx="1"><i></i>折光</button>
+<button aria-pressed="false" data-fx="2"><i></i>字符</button>
+</div>
+<div class="sliders"><label>强度 <output for="power"></output><input id="power" type="range" min="0" max="100" value="70"></label>
+<label>密度 <output for="density"></output><input id="density" type="range" min="0" max="100" value="52"></label></div>
+<div class="labActions"><button id="reset">还原</button><button id="source"><svg><use href="#code"/></svg>查看代码</button></div>
+</div></div>
+</section>
+</main>
+<footer>
+<div class="help"><svg><use href="#hand"/></svg><span>拖动或滚轮切换</span></div>
+<div class="jog"><button id="prev" class="round" aria-label="上一部作品"><svg viewBox="0 0 24 24"><path d="M5 5v14m14 0L8 12 19 5Z" fill="currentColor"/></svg></button>
+<div id="scale" aria-label="拖动选择作品" role="slider" tabindex="0" aria-valuemin="1" aria-valuemax="12"><div id="ruler"></div></div>
+<button id="next" class="round" aria-label="下一部作品"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 19l11-7L5 5Z" fill="currentColor"/></svg></button>
+</div>
+<button id="shortcut"><kbd>?</kbd> 快捷键</button>
+</footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="topline"><span id="panelTitle"></span><button id="shareThis"><svg><use href="#share"/></svg>分享</button><button id="quit" class="round" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<div id="cinema" hidden>
+<video controls playsinline webkit-playsinline preload="none" id="movie" aria-describedby="filmSummary"></video>
+<p id="videoError" hidden><a id="direct" target="_blank" rel="noopener">直接打开片段</a></p>
+<div class="synopsis"><h3>作品简介<span id="filmGenre"></span></h3><p id="filmSummary"></p></div>
+<div class="playerRow"><button id="replay">再看一次</button><button id="inLab"><svg><use href="#code"/></svg>在代码实验室打开</button><button id="readNote">创作手记</button></div></div>
+<article id="essay" hidden>
+<div class="essayHero"><img id="essayCover" alt=""><div><div id="essayGenre"></div><h2 id="filmName"></h2></div></div>
+<p id="story"></p><h3>创作手记</h3><p id="note"></p><small id="credit"></small>
+<div class="essayActions"><button id="fromEssay" class="bright"><svg><use href="#play"/></svg>播放片段　00:06</button><button id="nextEssay">下一篇 <span id="nextName"></span><span aria-hidden="true">→</span></button></div>
+</article>
+<article id="profile" hidden><section id="about" class="wrap">
+<div class="identity"><div class="kicker">关于导演</div><h2 id="bioTitle">李振宁</h2><div class="roman">LI ZHENNING</div>
+<a class="btn secondary pdf" href="li-zhenning.pdf" target="_blank" rel="noopener"><svg><use href="#paper"/></svg>个人简介 <span>PDF</span></a></div>
+<div class="bio"><h3>AIGC 导演、创作工具开发者</h3>
+<p>李振宁就读于华北水利水电大学，现任 ANS（AI Never Stops）社区 AIGC 负责人，发起「郑在生成｜AIGC 创作实验室」。他用影像讲述航空、河流、非遗与普通人的生活，也为创作者开发工具。</p>
+<p>他的商业作品包括央企合作项目《福建宣传片》与《科明 HOP 工业天棚灯》宣传片。他承接的短剧项目包括 12 集城市文旅短剧、约 80 分钟的长篇 AI 漫剧及语音社交平台合作短剧。为了让人物、道具和镜头在不同集之间保持连贯，他搭建了从知识梳理、剧本、角色与场景设计到分镜和提示词质控的“五冠军链”制作流程。</p>
+<details><summary>创作工具　《镜头翻译机》</summary><p>在三维场景里调整机位、焦段、景别和运镜，生成中英文视频提示词。李振宁为这款工具制作了 24 条测试样片，每次只调整一个参数，让创作者看到参数变化对画面的影响。</p></details>
+<details><summary>行业分享　WaytoAGI 郑州站</summary><p>2026 年 11 月，李振宁受邀担任第 29 期 AI 切磋大会郑州站特邀分享嘉宾，以《AIGC 全流程影视生产工作流与社区共建实践》为题，分享从创意开发到成片交付的经验。</p><a href="https://mp.weixin.qq.com/s/N3WN1N7mJhKNoQ0FKMEYQw" rel="noreferrer" target="_blank">阅读 ANS 人物专访</a></details></div>
+</section>
+<section id="awards" class="wrap"><h2>奖项与荣誉</h2>
+<dl>
+<div><dt>星火杯·2026 中国航展 AIGC 影视创意大赛<small>《出框》获推荐参加中国微电影大典“金蜂鸟奖”三微比赛 AIGC 专项</small></dt><dd>优秀作品</dd></div>
+<div><dt>华北水利水电大学“中金杯”</dt><dd>一等奖</dd></div>
+<div><dt>中原黑客松</dt><dd>二等奖</dd></div>
+<div><dt>圆方智谷 · AI 入企黑客松（永联实业专场）</dt><dd>三等奖</dd></div>
+</dl></section>
+</article>
+<article id="shortcuts" hidden><h2>快捷键</h2><p><kbd>←</kbd> <kbd>→</kbd>　切换作品</p><p><kbd>空格</kbd>　播放当前片段</p><p><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd>　影廊、总览、代码实验室</p><p><kbd>Esc</kbd>　关闭弹窗或回到影廊</p></article>
+<article id="shader" hidden><div class="sourceRow"><h2 id="fxName"></h2><button id="copyCode">复制代码</button></div><p id="fxIntro"></p><pre><code id="sourceText"></code></pre></article>
+<div id="dialogToast" class="toast" role="status"></div>
+</dialog>
+<div id="pageToast" class="toast" role="status"></div>
+<noscript>请启用 JavaScript 体验交互影廊。<a href="film/frame.mp4">播放《出框》</a></noscript>
+</body>
+</html>
+

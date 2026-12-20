@@ -1,0 +1,94 @@
+/* A short film leader, only present at the portfolio entrance. */
+#prologue{display:none;position:fixed;inset:0;z-index:200;background:radial-gradient(ellipse at 50% 49%,#3f2817,#19110b 24%,#08080a 65%);overflow:hidden;isolation:isolate;color:#fbdfb5;touch-action:pan-y}
+.premiere #prologue{display:block}
+#prologue:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse closest-side,#090806de,#100e0a73 52%,transparent),radial-gradient(ellipse at center,transparent 49%,#050508b0 96%);z-index:1;pointer-events:none}
+.passage,#lightpath{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.passage{perspective-origin:50% 50%;transform-style:preserve-3d}
+.celluloid{position:absolute;top:50%;left:50%;contain:layout;will-change:transform;backface-visibility:hidden;box-sizing:border-box;padding:3.25% 0;background:linear-gradient(120deg,#4c3a2a,#171312 52%,#6e5032);border:1px solid #edc28569;overflow:hidden;box-shadow:0 0 24px #dc843c1f,0 10px 45px #08050488}
+.celluloid:before,.celluloid:after,#rushes:before,#rushes:after{content:'';position:absolute;left:1%;right:1%;height:5%;background:repeating-linear-gradient(90deg,#070707 0 3%,transparent 3% 5%);opacity:.83;pointer-events:none}
+.celluloid:before,#rushes:before{top:2%}
+.celluloid:after,#rushes:after{bottom:2%}
+.celluloid img{position:absolute;width:97%;height:81%;top:9.5%;left:1.5%;object-fit:cover;object-position:50% 3%;filter:saturate(.83) sepia(.12)}
+#lightpath{z-index:2}
+.proTitle{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;z-index:3;will-change:opacity,transform;pointer-events:none}
+.proTitle img{width:clamp(41px,4.5vw,79px);height:auto;margin:0 0 clamp(11px,2.6vh,26px)}
+.proTitle b{font:600 clamp(42px,5.1vw,92px)/1.2 "Songti SC",STSong,SimSun,serif;color:#fff2da;letter-spacing:.17em;padding-left:.17em;text-shadow:0 0 32px #f3ba6f40}
+.proTitle span{font:clamp(10px,1vw,16px) var(--mono);letter-spacing:.39em;padding-left:.39em;color:#edd4a9;margin-top:clamp(12px,2.25vh,24px)}
+.proTitle i{color:#eaac58;font-style:normal}
+#lastFrame{position:absolute;left:50%;top:50%;z-index:4;opacity:0;overflow:hidden;will-change:transform;box-shadow:0 0 1px 1px #f7c47988,0 0 60px #e7903e42;pointer-events:none}
+#lastFrame img{width:100%;height:100%;object-fit:cover;object-position:center 2%}
+#lastFrame:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse farthest-side,transparent 46%,#0b060559)}
+.proMeta{position:absolute;left:var(--gutter);right:var(--gutter);bottom:calc(clamp(24px,5vh,65px) + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;z-index:5;gap:10px;font: .75rem var(--mono);letter-spacing:.16em;text-shadow:0 0 10px #010101}
+.proMeta b{font:inherit;color:#ffedce}
+#skipStart{font: .84rem var(--sans);letter-spacing:.05em;padding:10px 16px;border:1px solid #edd5b54f;background:#100e0d80;color:#fff1db;border-radius:30px;backdrop-filter:blur(10px)}
+#skipStart:hover{background:#382418c9}
+#proTime,#travel{inset:auto 0 0;position:absolute;z-index:7;height:2px;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#b7894c,#ffe3ac);box-shadow:0 0 8px #ffdc7959;pointer-events:none}
+#travel{position:fixed;top:0;bottom:auto;z-index:8}
+#again{gap:7px;font-size:.8rem;color:#e5d2b5;min-height:36px}
+#again svg{width:19px;height:19px;transition:transform .45s}
+#again:hover svg{transform:rotate(-85deg)}
+body:not([data-mode=home]) :is(#again,#travel){display:none}
+@media(max-width:1170px){#again span{display:none}.actions{gap:19px}}
+@media(max-width:850px){
+ body[data-mode=home] #again{position:absolute;left:calc(var(--gutter) + 43px);width:32px;height:32px;min-height:32px}
+ .proTitle img{width:43px}.proTitle b{font-size:clamp(37px,8.6vw,59px)}
+ .proTitle span{letter-spacing:.29em}.proMeta{font-size:.64rem}
+}
+@media(max-width:490px){
+ body[data-mode=home] #again{position:absolute;left:var(--gutter);top:69px;width:auto;background:#100d0cb0;border:1px solid #f3dab046;backdrop-filter:blur(8px);min-height:28px;padding:0 9px;gap:4px;border-radius:18px;height:28px}
+ #again svg{height:14px;width:14px}#again span{display:inline;font-size:.67rem}
+}
+@media(max-height:490px){.proTitle img{width:30px;margin-bottom:6px}.proTitle b{font-size:33px}.proTitle span{font-size:9px;margin-top:7px}}
+.premiere .statement>*,.premiere header{animation:none!important}
+#split{overflow:hidden}
+.plane{position:absolute;inset:0;pointer-events:none;transform-origin:center}
+#split .plane #ascii{clip-path:inset(0 0 0 var(--lineAt,var(--split)))}
+#split #embers{position:absolute;pointer-events:none;inset:0;width:100%;height:100%}
+#split #probe{position:absolute;width:100%;height:100%;inset:0;pointer-events:none;object-fit:fill}
+#split #wipe{cursor:crosshair}
+#split.onRail #wipe{cursor:ew-resize}
+#split:hover:not(.onRail):not(:focus-within) .beam:after{opacity:0}
+#split .falloff,#split .beam{pointer-events:none}
+.honors li{transform-style:preserve-3d;transition:transform .35s ease-out}
+.honors li:after{content:'';position:absolute;inset:-18px 0;border-radius:10%;background:radial-gradient(ellipse at var(--gx,50%) var(--gy,50%),#d4a5501f,transparent 67%);opacity:0;transition:opacity .4s;pointer-events:none}
+.honors li:hover:after{opacity:1}
+.honors li:hover strong{color:#fff3d7;text-shadow:0 0 25px #f6ba4b55}
+.honors strong svg{transition:color .24s}
+.honors li:hover strong svg{color:#ffe6ae}
+#enterLab,#enterArc,#screenPlay,#drift{position:relative;overflow:hidden}
+:is(#enterArc,#enterLab,#screenPlay,#drift):after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#fff6,transparent 68%);transform:translateX(-120%);pointer-events:none}
+:is(#enterArc,#enterLab,#screenPlay,#drift):hover:after{transform:translateX(115%);transition:transform .7s}
+.reelSpan{height:clamp(200px,17vw,344px);position:relative;margin:1.3vw -1vw 2.3vw;perspective:1450px;isolation:isolate;touch-action:pan-y;user-select:none}
+.reelSpan:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0c0c0dfa,#0c0c0d00 15%,transparent 85%,#0c0c0dfa);pointer-events:none}
+#rushes{--size:clamp(214px,19.6vw,416px);display:flex;position:absolute;top:50%;left:0;width:max-content;gap:0;will-change:transform;background:linear-gradient(120deg,#28231d,#151413 50%,#28231d);border-block:1px solid #ddae615e;box-shadow:0 15px 25px #0005;transform-origin:left center;padding:calc(var(--size)*.056) 0}
+#rushes:after,#rushes:before{height:4.3%;left:0;right:0;background:repeating-linear-gradient(90deg,#060606 0 calc(var(--size)*.033),transparent calc(var(--size)*.033) calc(var(--size)*.065))}
+#rushes button{display:block;position:relative;width:var(--size);aspect-ratio:1.99;overflow:hidden;cursor:pointer;border-inline:4px solid #141311;color:#fffcf3}
+#rushes button:focus-visible{outline-offset:-4px}
+#rushes img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 4%;filter:brightness(.8) saturate(.84);pointer-events:none;-webkit-user-drag:none;transition:transform .55s cubic-bezier(.2,.8,.26,1),filter .38s}
+#rushes button:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,#030305dc)}
+#rushes b{font-size:.89rem;letter-spacing:.05em;font-weight:500;position:absolute;bottom:10%;left:6%;z-index:1;display:flex;align-items:center;gap:9px}
+#rushes i{font: .74rem var(--mono);color:var(--p)}
+#rushes button:is(:focus-visible,:hover) img{transform:scale(1.085);filter:none}
+#rushes button:is(:focus-visible,:hover) b{color:#fff}
+#rushes svg{position:absolute;bottom:10%;right:6%;color:var(--p);width:16px;height:16px;z-index:1}
+@media(max-width:850px){
+ #rushes{--size:clamp(173px,51vw,273px)}
+ #rushes button{border-inline-width:2.5px}
+ #rushes b{font-size:.77rem;gap:5px}#rushes i{font-size:.66rem}#rushes svg{width:12px}
+ .reelSpan{height:clamp(145px,37vw,220px);margin:0 -1vw 16px}
+}
+@media(prefers-reduced-motion:reduce){
+ #rushes{transform:none!important;top:0}
+ .reelSpan{height:auto;overflow-x:auto;padding:0;margin:16px 0 32px;scrollbar-width:thin}
+ .reelSpan:before{display:none}
+ #rushes{position:relative}
+}
+
+
+body[data-mode=home] .statement>*{animation:none!important}
+#lastFrame:after{background:linear-gradient(0deg,#0c0b0a 0%,#0c0b0af5 6%,transparent 18%),radial-gradient(ellipse farthest-side,transparent 46%,#0b060559)}
+#rushes.pulling button{cursor:grabbing}
+#home .monitor{transform-origin:50% 100%}
+#prologue #skipStart:focus{outline:none}
+@media(max-width:850px) and (min-width:491px){body[data-mode=home] nav{gap:18px}}
+
