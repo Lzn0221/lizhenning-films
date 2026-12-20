@@ -16,7 +16,8 @@ nav button svg{display:none}
 nav button[data-view=lab] svg{display:block;width:18px}
 #brand img{width:42px}
 .actions .round,.jog .round{border-color:#f8e0c34d}
-#home{width:100%;overflow:hidden;background:linear-gradient(180deg,#090a0c,#0d0d0e 67%,#0b0b0d)}
+/* Focus on an off-screen film must move the strip, never the whole page. */
+#home{width:100%;overflow:hidden;overflow:clip;background:linear-gradient(180deg,#090a0c,#0d0d0e 67%,#0b0b0d)}
 .feature{--height:clamp(566px,73.5svh,52vw);height:var(--height);position:relative;display:flex;align-items:center;padding:var(--top) var(--gutter) 0;isolation:isolate}
 .statement{position:relative;z-index:1;width:39%;user-select:text;pointer-events:none;max-width:675px;padding-bottom:1vw}
 .folioStamp{display:flex;align-items:center;gap:15px;font: .75rem/1.45 var(--mono);color:#eccb9a;letter-spacing:.17em}
