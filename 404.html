@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0d0c0b">
+<title>李振宁 · 作品集入口</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#0d0c0b;color:#fff6e5;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(86vw,42rem);padding:4rem 0}
+header{display:flex;align-items:center;gap:1rem;color:#f4d3a0;letter-spacing:.18em;font:600 .83rem monospace;border-bottom:1px solid #f4d3a02b;padding-bottom:1.4rem}
+svg{width:2.6rem}h1{font:500 clamp(2.25rem,8vw,4.2rem)/1.16 "Songti SC","SimSun",serif;margin:2.5rem 0 .6rem}
+p{font-size:1rem;line-height:1.75;color:#c4bcb0;margin:0 0 2rem}
+a{font-weight:600;display:inline-block;padding:.95rem 1.4rem;border-radius:.3rem;background:#f2d09c;color:#25180a;text-decoration:none}
+a:focus-visible{outline:3px solid white;outline-offset:5px}
+</style>
+</head>
+<body>
+<main>
+<header><svg viewBox="0 0 56 44" aria-hidden="true" fill="currentColor"><path d="M12 4h11L10 40H0zM26 4h29l-3 8-20 19h13l-3 9H13l3-8 20-19H23z"/></svg>LI ZHENNING &nbsp; / &nbsp; FILM × CODE</header>
+<h1>李振宁作品集</h1>
+<p>这个地址没有对应的页面。请从首页浏览 12 部作品与代码实验。</p>
+<a id="home" href="https://lzn0221.github.io/lizhenning-films/index.html">打开作品集　↗</a>
+</main>
+<script>
+(function(){
+ var home=document.getElementById('home');
+ var root='/lizhenning-films/';
+ var path=location.pathname;
+ if(location.hostname!=='lzn0221.github.io'||path.indexOf(root)!==0||path===root+'index.html'||path===root+'404.html')return;
+ var suffix=location.hash;
+ if(!/^#(?:home|camera|opening|awards|about|works|culture|stories|animation|commercial|gallery|lab|(?:intro|gallery|film)\/[a-z]+|lab\/[a-z]+\/[a-z0-9]+\/[0-9.]+\/[0-9.]+)$/.test(suffix))suffix='';
+ home.href+=suffix;
+ location.replace(home.href);
+})();
+</script>
+</body>
+</html>

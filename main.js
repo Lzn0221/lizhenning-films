@@ -262,7 +262,7 @@ async function copy(text,msg){
 async function share(film){
  const intro=film&&panel.dataset.page==='essay';
  const suffix=film?(intro?'#intro/':'#film/')+key:mode==='lab'?'#lab/'+key+'/'+$('[data-fx][aria-pressed=true]').dataset.fx+'/'+$('#power').value+'/'+$('#density').value:mode==='grid'?categoryLinks[filterId]:mode==='arc'?'#gallery/'+key:'';
- const url=location.origin+location.pathname+suffix;
+ const url=new URL('index.html',location.href).href+suffix;
  if(navigator.share&&coarse.matches){try{await navigator.share({title:film?works[key].title:document.title,url});return}catch(e){if(e.name==='AbortError')return}}
  return copy(url,intro?'已复制简介链接':film?'已复制作品链接':mode==='lab'?'已复制实验链接':'已复制作品集链接')
 }
